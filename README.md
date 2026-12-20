@@ -59,7 +59,9 @@ after the 2026-09/12 fix rounds, so either can be tested.
   broken escapes), lua formatting normalization, `levelsDesc/3a.json` author
   typo (`falce`) fixed; synced repo v22 → distributed v24.
 - 2026-12-20 QA round: removed 4 stale `levelObjects/` engine-sheet shadows +
-  `nschg (1).json` junk file (both copies: this repo and `Conundrum-packed`).
+  `nschg (1).json` junk file (both copies: this repo and `Conundrum-packed`);
+  synced `Y.png` / `Yspinner.png` sprite sheets from the distributed zip
+  (the repo shipped the spriteDescs but not the textures).
 
 ## Known quirks
 
