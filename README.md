@@ -18,7 +18,7 @@ and maintained here by NYRDS.
 # boot gate (kinds construct, level loads):
 bash ../../mod_compat_sweep.sh
 # in-game bot battery (grades coverage + lua errors):
-TARGETS=conundrum bash /path/to/remixed-dungeon/tools/mod_levels_test.sh
+TARGETS=Conundrum bash /path/to/remixed-dungeon/tools/mod_levels_test.sh
 ```
 
 The bot battery uses the PACKED copy (`Conundrum-packed/`), not this repo —
