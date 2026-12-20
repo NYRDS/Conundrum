@@ -76,3 +76,8 @@ after the 2026-09/12 fix rounds, so either can be tested.
   informational.
 - The packed copy is the shipping artifact — apply any fix to BOTH this repo
   and `../../repos/Conundrum-packed/Conundrum`.
+- **Bot-battery pacing:** new games start on `yog` (depth-0 `isSafe`
+  `noFogOfWar` scripted throne-room intro) and the story floors are large,
+  so the random levelsTest bot leaves only ~1-2 floors per 10 min — below
+  the generic 3-leaf bar. Boot gate + 0 fatal errors is the meaningful
+  signal for this mod; 0 lua errors / 0 ModError confirmed 2026-12-20.
