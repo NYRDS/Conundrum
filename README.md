@@ -63,7 +63,11 @@ after the 2026-09/12 fix rounds, so either can be tested.
   restored `Y.png` / `Yspinner.png` sprite sheets (present in the packed
   copy, absent from both the v24 zip and this repo — the spriteDescs shipped
   without their textures, which is why old-engine boots died on
-  "Missing file: Yspinner.png").
+  "Missing file: Yspinner.png"); **synced the whole strictified tree into
+  `Conundrum-packed`** — the packed copy was still zip-verbatim, its
+  `levelsDesc/yog.json` kept the author's hjson-ish `"objects" = [` syntax
+  (parse fail → `PredesignedLevel` "width not found" crash loop → the
+  in-game test bot wedged at 0 levels whenever its sweep reached yog).
 
 ## Known quirks
 
