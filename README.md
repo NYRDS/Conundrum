@@ -60,8 +60,10 @@ after the 2026-09/12 fix rounds, so either can be tested.
   typo (`falce`) fixed; synced repo v22 → distributed v24.
 - 2026-12-20 QA round: removed 4 stale `levelObjects/` engine-sheet shadows +
   `nschg (1).json` junk file (both copies: this repo and `Conundrum-packed`);
-  synced `Y.png` / `Yspinner.png` sprite sheets from the distributed zip
-  (the repo shipped the spriteDescs but not the textures).
+  restored `Y.png` / `Yspinner.png` sprite sheets (present in the packed
+  copy, absent from both the v24 zip and this repo — the spriteDescs shipped
+  without their textures, which is why old-engine boots died on
+  "Missing file: Yspinner.png").
 
 ## Known quirks
 
